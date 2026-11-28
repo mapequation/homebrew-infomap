@@ -1,8 +1,8 @@
 class Infomap < Formula
   desc "Multi-level network clustering based on the Map Equation"
   homepage "https://github.com/mapequation/infomap"
-  url "https://github.com/mapequation/infomap/archive/refs/tags/v2.15.1.tar.gz"
-  sha256 "6988eaffab6b8416a5fd7bfa4d6d6bb517ca153f335a04ff2f669d3a71fb7925"
+  url "https://github.com/mapequation/infomap/archive/refs/tags/v2.16.1.tar.gz"
+  sha256 "f8609c00e41f175b4123318308aadcdda0e391b8dfc79440dd83dc0713c2332a"
   license "GPL-3.0-or-later"
 
   option "without-openmp", "Build without OpenMP support"
